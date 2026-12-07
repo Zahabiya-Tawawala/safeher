@@ -1,0 +1,88 @@
+location_id,location_name,area,category,aliases,latitude,longitude,women_crimes
+1,Connaught Place,Central Delhi,Market,CP|Rajiv Chowk|Connaught Circus,28.6315,77.2167,143
+2,India Gate,New Delhi,Landmark,Kartavya Path|Rajpath,28.6129,77.2295,62
+3,New Delhi Railway Station,Paharganj,Transit,NDLS|New Delhi Station,28.6428,77.2194,167
+4,Old Delhi Railway Station,Old Delhi,Transit,DLI|Delhi Junction|Purani Dilli Station,28.6606,77.2278,118
+5,Red Fort,Old Delhi,Landmark,Lal Qila,28.6562,77.241,116
+6,Chandni Chowk,Old Delhi,Market,Chandni Chowk Market,28.6506,77.2303,126
+7,Jama Masjid,Old Delhi,Landmark,Jama Masjid Delhi,28.6507,77.2334,94
+8,Kashmere Gate ISBT,North Delhi,Transit,ISBT|Kashmiri Gate|Maharana Pratap ISBT,28.6676,77.2282,113
+9,Karol Bagh,Central Delhi,Market,Karol Bagh Market|Ajmal Khan Road,28.6519,77.1905,126
+10,Paharganj,Central Delhi,Market,Main Bazaar|Paharganj Market,28.6448,77.213,150
+11,ITO,Central Delhi,Transit,ITO Chowk|Income Tax Office,28.6288,77.241,137
+12,Pragati Maidan,Central Delhi,Landmark,Bharat Mandapam|ITPO,28.6177,77.2433,110
+13,Rashtrapati Bhavan,New Delhi,Landmark,President House|Raisina Hill,28.6143,77.1995,70
+14,Khan Market,New Delhi,Market,Khan Market Metro,28.6003,77.227,95
+15,Lodhi Garden,New Delhi,Landmark,Lodi Garden|Lodhi Road,28.5931,77.2197,61
+16,Humayun's Tomb,Nizamuddin,Landmark,Humayun Tomb|Nizamuddin East,28.5933,77.2507,64
+17,Hazrat Nizamuddin Station,Nizamuddin,Transit,NZM|Nizamuddin Railway Station,28.5882,77.253,95
+18,Dr RML Hospital,New Delhi,Hospital,Ram Manohar Lohia Hospital|RML,28.6258,77.2,71
+19,Sir Ganga Ram Hospital,Rajinder Nagar,Hospital,Ganga Ram Hospital,28.638,77.1895,72
+20,Lok Nayak Hospital,Central Delhi,Hospital,LNJP Hospital|LNH,28.637,77.237,105
+21,AIIMS,South Delhi,Hospital,AIIMS Delhi|All India Institute of Medical Sciences|Ansari Nagar,28.5672,77.21,83
+22,Safdarjung Hospital,South Delhi,Hospital,Safdarjung|VMMC,28.5685,77.2066,57
+23,INA Market,South Delhi,Market,INA|Dilli Haat INA,28.5742,77.2105,112
+24,Sarojini Nagar Market,South Delhi,Market,Sarojini Nagar|Sarojini,28.575,77.1985,90
+25,Green Park,South Delhi,Residential,Green Park Metro,28.5599,77.206,48
+26,Hauz Khas Village,South Delhi,Market,HKV|Hauz Khas,28.5535,77.1943,83
+27,IIT Delhi,South Delhi,Education,IITD|Indian Institute of Technology Delhi,28.545,77.1926,58
+28,Malviya Nagar,South Delhi,Residential,Malviya Nagar Market,28.5355,77.21,63
+29,Saket,South Delhi,Market,Select Citywalk|Saket Metro|DLF Saket,28.5285,77.219,85
+30,Lajpat Nagar,South Delhi,Market,Lajpat Nagar Central Market,28.5677,77.2433,101
+31,Defence Colony,South Delhi,Residential,Defence Colony Market,28.574,77.2327,59
+32,Greater Kailash,South Delhi,Market,GK1|GK-1|M Block Market|Greater Kailash 1,28.5483,77.235,93
+33,Nehru Place,South Delhi,Market,Nehru Place Market|Nehru Place Metro,28.5491,77.2518,100
+34,Kalkaji Mandir,South Delhi,Landmark,Kalkaji|Kalka Ji Temple,28.5497,77.2588,69
+35,Okhla,South East Delhi,Residential,Okhla Industrial Area|NSIC,28.5533,77.264,56
+36,Jamia Millia Islamia,South East Delhi,Education,Jamia|JMI,28.561,77.281,68
+37,Sarita Vihar,South East Delhi,Residential,Sarita Vihar Metro,28.5285,77.289,73
+38,Indraprastha Apollo Hospital,South East Delhi,Hospital,Apollo Hospital|Apollo Sarita Vihar,28.542,77.283,83
+39,Badarpur Border,South East Delhi,Outskirts,Badarpur,28.4932,77.3037,87
+40,Qutub Minar,South Delhi,Landmark,Qutab Minar|Mehrauli,28.5245,77.1855,87
+41,Chhatarpur,South Delhi,Residential,Chhatarpur Metro|Chattarpur,28.5063,77.1749,55
+42,Vasant Kunj,South West Delhi,Residential,Ambience Mall Vasant Kunj|Vasant Kunj Mall,28.5198,77.156,48
+43,Vasant Vihar,South West Delhi,Residential,Vasant Vihar Market|Basant Lok,28.5575,77.158,58
+44,JNU,South West Delhi,Education,Jawaharlal Nehru University|JNU Delhi,28.5402,77.1662,63
+45,Munirka,South West Delhi,Residential,Munirka Village|Munirka Metro,28.5575,77.1735,47
+46,RK Puram,South West Delhi,Residential,R K Puram|Ramakrishna Puram,28.566,77.176,54
+47,Dhaula Kuan,South West Delhi,Transit,Dhaula Kuan Metro|Dhaula Kuan Flyover,28.5922,77.1626,98
+48,Akshardham,East Delhi,Landmark,Akshardham Temple|Swaminarayan Akshardham,28.6127,77.2773,117
+49,Laxmi Nagar,East Delhi,Market,Laxmi Nagar Metro,28.6304,77.2773,130
+50,Mayur Vihar,East Delhi,Residential,Mayur Vihar Phase 1,28.6045,77.2937,62
+51,Preet Vihar,East Delhi,Residential,Preet Vihar Metro,28.641,77.295,81
+52,Anand Vihar ISBT,East Delhi,Transit,Anand Vihar|Anand Vihar Terminal|ISBT Anand Vihar,28.6469,77.3164,108
+53,Karkardooma,East Delhi,Residential,Karkardooma Court|Karkardooma Metro,28.6516,77.3053,66
+54,Shahdara,North East Delhi,Transit,Shahdara Station|Shahdara Metro,28.6733,77.2897,165
+55,Dilshad Garden,North East Delhi,Residential,Dilshad Garden Metro,28.6758,77.3214,69
+56,Civil Lines,North Delhi,Residential,Civil Lines Metro,28.6773,77.225,60
+57,Delhi University North Campus,North Delhi,Education,DU|DU North Campus|Vishwavidyalaya|Delhi University,28.6945,77.2145,55
+58,Kamla Nagar,North Delhi,Market,Kamla Nagar Market,28.6832,77.204,112
+59,Mukherjee Nagar,North Delhi,Education,Mukherjee Nagar Market|Batra Cinema,28.705,77.209,75
+60,Model Town,North Delhi,Residential,Model Town Metro,28.7152,77.1932,62
+61,Azadpur,North Delhi,Transit,Azadpur Mandi|Azadpur Metro,28.7075,77.1745,129
+62,Burari,North Delhi,Outskirts,Burari Chowk,28.751,77.199,76
+63,Shalimar Bagh,North West Delhi,Residential,Shalimar Bagh Metro,28.717,77.162,78
+64,Jahangirpuri,North West Delhi,Residential,Jahangir Puri,28.7267,77.1626,75
+65,Netaji Subhash Place,North West Delhi,Market,NSP|Netaji Subhash Place Metro,28.6957,77.1522,130
+66,Pitampura,North West Delhi,Residential,Pitampura Metro|TV Tower Pitampura,28.7025,77.1317,71
+67,Rohini West,North West Delhi,Residential,Rohini Sector 3|Rohini,28.7149,77.1154,82
+68,Rithala,North West Delhi,Residential,Rithala Metro,28.7209,77.107,85
+69,Paschim Vihar,North West Delhi,Residential,Paschim Vihar Metro,28.671,77.102,71
+70,Punjabi Bagh,West Delhi,Residential,Punjabi Bagh Club,28.672,77.129,68
+71,Mundka,North West Delhi,Outskirts,Mundka Metro|Mundka Industrial Area,28.682,77.03,82
+72,Nangloi,North West Delhi,Outskirts,Nangloi Metro|Nangloi Railway Station,28.683,77.064,107
+73,Rajouri Garden,West Delhi,Market,Rajouri Garden Metro|Rajouri Garden Market,28.6492,77.1224,119
+74,Kirti Nagar,West Delhi,Market,Kirti Nagar Furniture Market,28.656,77.142,134
+75,Naraina,West Delhi,Residential,Naraina Vihar|Naraina Industrial Area,28.629,77.137,72
+76,Subhash Nagar,West Delhi,Residential,Subhash Nagar Metro,28.64,77.113,58
+77,Hari Nagar,West Delhi,Residential,Hari Nagar Clock Tower,28.6283,77.1075,61
+78,Tilak Nagar,West Delhi,Residential,Tilak Nagar Metro,28.6362,77.0967,68
+79,Janakpuri West,West Delhi,Residential,Janakpuri|Janak Puri|Janakpuri District Centre,28.6296,77.0777,52
+80,Peeragarhi,West Delhi,Transit,Peera Garhi|Peeragarhi Chowk,28.6795,77.0925,118
+81,Uttam Nagar,West Delhi,Residential,Uttam Nagar East,28.619,77.056,56
+82,Vikaspuri,West Delhi,Residential,Vikas Puri,28.644,77.07,54
+83,Dwarka Sector 21,South West Delhi,Transit,Dwarka Sec 21|Dwarka Sector 21 Metro,28.5522,77.0582,80
+84,Dwarka Sector 10,South West Delhi,Residential,Dwarka Sec 10|Dwarka Sector 10 Metro,28.5811,77.0575,58
+85,IGI Airport Terminal 3,South West Delhi,Transit,Delhi Airport|IGI Airport|T3|Indira Gandhi International Airport,28.5562,77.1,83
+86,Palam,South West Delhi,Residential,Palam Railway Station|Palam Village,28.5906,77.0897,47
+87,Najafgarh,South West Delhi,Outskirts,Najafgarh Market|Najafgarh Bus Stand,28.609,76.979,68

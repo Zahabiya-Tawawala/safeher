@@ -1,0 +1,278 @@
+source,destination,distance,lighting,activity,accessibility,emergency,incident
+Connaught Place,India Gate,3.14,82,88,91,80,80
+Connaught Place,New Delhi Railway Station,1.67,75,97,75,80,70
+Connaught Place,Karol Bagh,4.44,83,97,84,80,68
+Connaught Place,Paharganj,1.98,84,97,84,75,65
+Connaught Place,ITO,3.11,83,97,86,83,68
+Connaught Place,Rashtrapati Bhavan,3.31,83,87,86,79,80
+Connaught Place,Dr RML Hospital,2.27,80,89,91,89,70
+Connaught Place,Sir Ganga Ram Hospital,3.58,78,93,86,83,70
+Connaught Place,Lok Nayak Hospital,2.7,86,97,90,91,76
+India Gate,ITO,2.72,86,85,87,89,81
+India Gate,Pragati Maidan,1.88,95,87,92,83,79
+India Gate,Rashtrapati Bhavan,3.81,91,81,90,81,84
+India Gate,Khan Market,1.85,94,85,83,83,76
+India Gate,Lodhi Garden,3.12,93,80,91,86,79
+New Delhi Railway Station,Chandni Chowk,1.78,67,93,61,67,60
+New Delhi Railway Station,Jama Masjid,2.11,66,95,67,73,66
+New Delhi Railway Station,Karol Bagh,3.9,78,94,69,69,63
+New Delhi Railway Station,Paharganj,0.86,78,95,76,80,66
+New Delhi Railway Station,Dr RML Hospital,3.48,80,97,76,80,67
+New Delhi Railway Station,Lok Nayak Hospital,2.39,69,97,78,82,70
+Old Delhi Railway Station,Red Fort,1.79,74,93,66,76,59
+Old Delhi Railway Station,Chandni Chowk,1.48,70,97,58,68,57
+Old Delhi Railway Station,Jama Masjid,1.6,73,97,64,79,56
+Old Delhi Railway Station,Kashmere Gate ISBT,1.01,73,95,69,81,68
+Old Delhi Railway Station,Paharganj,2.96,74,92,81,81,61
+Old Delhi Railway Station,Civil Lines,2.44,65,78,70,69,68
+Old Delhi Railway Station,Kamla Nagar,4.45,75,88,75,75,65
+Red Fort,Chandni Chowk,1.58,71,96,64,76,62
+Red Fort,Jama Masjid,1.25,76,97,63,72,70
+Red Fort,Kashmere Gate ISBT,2.31,70,97,76,69,74
+Red Fort,Lok Nayak Hospital,2.82,74,97,78,82,67
+Red Fort,Civil Lines,3.66,72,76,64,71,67
+Chandni Chowk,Jama Masjid,0.39,73,97,59,67,68
+Chandni Chowk,Kashmere Gate ISBT,2.47,64,96,70,78,67
+Chandni Chowk,Paharganj,2.35,73,97,75,70,61
+Chandni Chowk,Lok Nayak Hospital,2.14,75,95,75,84,68
+Jama Masjid,Kashmere Gate ISBT,2.53,72,97,71,80,64
+Jama Masjid,Paharganj,2.72,72,92,71,73,66
+Jama Masjid,ITO,3.31,80,93,73,81,71
+Jama Masjid,Lok Nayak Hospital,2.03,82,97,75,82,66
+Kashmere Gate ISBT,Civil Lines,1.46,64,73,71,73,66
+Kashmere Gate ISBT,Delhi University North Campus,4.26,77,84,81,70,74
+Kashmere Gate ISBT,Kamla Nagar,3.81,73,94,78,74,66
+Karol Bagh,Paharganj,3.03,76,92,89,77,70
+Karol Bagh,Dr RML Hospital,3.96,84,87,91,81,68
+Karol Bagh,Sir Ganga Ram Hospital,2.01,80,90,93,82,72
+Paharganj,Dr RML Hospital,3.2,84,96,86,88,73
+Paharganj,Sir Ganga Ram Hospital,3.14,77,96,93,86,71
+ITO,Pragati Maidan,1.63,84,97,94,80,69
+ITO,Lok Nayak Hospital,1.29,83,93,85,87,67
+ITO,Laxmi Nagar,4.61,73,93,78,76,68
+Pragati Maidan,Khan Market,3.26,90,89,90,85,79
+Pragati Maidan,Humayun's Tomb,3.65,84,87,89,76,74
+Pragati Maidan,Lok Nayak Hospital,2.9,85,97,94,83,70
+Pragati Maidan,Akshardham,4.37,74,89,82,73,66
+Pragati Maidan,Laxmi Nagar,4.69,77,91,86,75,66
+Rashtrapati Bhavan,Lodhi Garden,4.0,88,79,93,84,85
+Rashtrapati Bhavan,Dr RML Hospital,1.66,87,91,97,93,90
+Rashtrapati Bhavan,Sir Ganga Ram Hospital,3.65,92,87,89,87,84
+Rashtrapati Bhavan,Dhaula Kuan,5.67,83,82,93,79,80
+Khan Market,Lodhi Garden,1.39,92,87,86,81,81
+Khan Market,Humayun's Tomb,3.17,87,88,80,80,74
+Khan Market,Hazrat Nizamuddin Station,3.73,90,90,84,80,72
+Lodhi Garden,Hazrat Nizamuddin Station,4.29,82,90,87,83,85
+Lodhi Garden,INA Market,2.97,89,86,88,76,82
+Lodhi Garden,Sarojini Nagar Market,3.75,90,87,93,78,81
+Lodhi Garden,Defence Colony,3.22,91,77,90,76,87
+Humayun's Tomb,Hazrat Nizamuddin Station,0.79,80,79,75,78,73
+Humayun's Tomb,Lajpat Nagar,3.82,75,90,87,74,70
+Humayun's Tomb,Defence Colony,3.61,85,74,81,75,72
+Humayun's Tomb,Akshardham,4.39,77,86,72,74,70
+Humayun's Tomb,Mayur Vihar,5.69,77,72,77,75,66
+Hazrat Nizamuddin Station,Lajpat Nagar,3.21,83,85,88,78,77
+Hazrat Nizamuddin Station,Defence Colony,3.29,78,74,81,85,73
+Hazrat Nizamuddin Station,Mayur Vihar,5.68,67,74,72,75,67
+Dr RML Hospital,Sir Ganga Ram Hospital,2.21,82,85,88,97,77
+AIIMS,Safdarjung Hospital,0.47,79,85,83,97,83
+AIIMS,INA Market,1.01,86,84,89,90,84
+AIIMS,Sarojini Nagar Market,1.84,82,80,87,89,80
+AIIMS,Green Park,1.17,85,75,86,86,79
+AIIMS,Hauz Khas Village,2.81,79,86,84,89,84
+AIIMS,Defence Colony,3.04,79,79,86,91,81
+Safdarjung Hospital,INA Market,0.96,89,81,84,89,85
+Safdarjung Hospital,Sarojini Nagar Market,1.39,90,77,81,90,83
+Safdarjung Hospital,Green Park,1.25,89,77,84,82,80
+Safdarjung Hospital,Hauz Khas Village,2.67,87,81,90,94,76
+INA Market,Sarojini Nagar Market,1.53,89,84,83,73,77
+INA Market,Green Park,2.14,83,81,79,71,81
+INA Market,Defence Colony,2.82,85,75,87,72,77
+Sarojini Nagar Market,Green Park,2.38,80,74,78,81,78
+Sarojini Nagar Market,RK Puram,3.14,79,68,80,70,76
+Sarojini Nagar Market,Dhaula Kuan,5.19,79,81,81,82,68
+Green Park,Hauz Khas Village,1.75,79,76,82,79,77
+Green Park,IIT Delhi,2.74,85,70,90,82,73
+Green Park,Malviya Nagar,3.56,80,69,85,72,76
+Hauz Khas Village,IIT Delhi,1.25,79,85,85,86,79
+Hauz Khas Village,Malviya Nagar,3.28,77,76,86,82,79
+Hauz Khas Village,Saket,4.79,83,90,86,86,79
+Hauz Khas Village,Vasant Vihar,4.65,71,72,81,77,72
+Hauz Khas Village,Munirka,2.7,74,74,77,71,74
+Hauz Khas Village,RK Puram,2.94,80,71,87,77,74
+IIT Delhi,Malviya Nagar,2.6,82,70,88,84,74
+IIT Delhi,Saket,4.11,76,88,80,88,80
+IIT Delhi,Qutub Minar,3.1,86,84,90,88,79
+IIT Delhi,Chhatarpur,6.03,84,68,85,78,79
+IIT Delhi,Vasant Vihar,4.75,74,69,84,81,71
+IIT Delhi,JNU,3.42,73,68,88,77,80
+IIT Delhi,Munirka,3.02,72,62,85,82,70
+IIT Delhi,RK Puram,3.7,72,63,87,72,76
+Malviya Nagar,Saket,1.53,75,81,78,79,77
+Malviya Nagar,Greater Kailash,3.67,82,81,82,80,70
+Malviya Nagar,Qutub Minar,3.49,82,68,82,81,85
+Malviya Nagar,Chhatarpur,6.14,74,66,82,81,81
+Saket,Greater Kailash,3.51,76,90,84,84,73
+Saket,Qutub Minar,4.29,84,81,78,88,79
+Lajpat Nagar,Defence Colony,1.62,83,80,84,70,78
+Lajpat Nagar,Greater Kailash,3.0,77,83,86,71,77
+Lajpat Nagar,Nehru Place,2.9,76,85,88,76,72
+Lajpat Nagar,Kalkaji Mandir,3.26,86,77,91,73,72
+Lajpat Nagar,Okhla,3.35,73,73,82,68,67
+Greater Kailash,Nehru Place,2.14,83,85,81,75,71
+Greater Kailash,Kalkaji Mandir,3.03,84,83,89,77,80
+Nehru Place,Kalkaji Mandir,0.89,81,79,85,86,73
+Nehru Place,Okhla,1.66,78,81,78,76,80
+Nehru Place,Jamia Millia Islamia,4.09,68,81,78,80,74
+Nehru Place,Indraprastha Apollo Hospital,4.09,81,80,76,87,69
+Kalkaji Mandir,Okhla,0.84,74,73,81,74,81
+Kalkaji Mandir,Jamia Millia Islamia,3.26,75,75,84,72,77
+Kalkaji Mandir,Sarita Vihar,4.91,80,73,86,76,70
+Kalkaji Mandir,Indraprastha Apollo Hospital,3.27,77,76,82,84,73
+Kalkaji Mandir,Badarpur Border,9.96,63,62,77,69,64
+Okhla,Jamia Millia Islamia,2.43,75,63,80,68,65
+Okhla,Sarita Vihar,4.79,74,69,77,71,70
+Okhla,Indraprastha Apollo Hospital,2.91,70,68,75,83,73
+Okhla,Badarpur Border,10.04,67,59,74,68,62
+Jamia Millia Islamia,Sarita Vihar,4.81,70,66,80,67,64
+Jamia Millia Islamia,Indraprastha Apollo Hospital,2.76,74,75,82,82,73
+Jamia Millia Islamia,Badarpur Border,10.22,65,66,74,69,65
+Sarita Vihar,Indraprastha Apollo Hospital,2.09,66,78,83,75,65
+Sarita Vihar,Badarpur Border,5.43,64,55,68,58,67
+Indraprastha Apollo Hospital,Badarpur Border,7.53,64,63,67,77,58
+Qutub Minar,Chhatarpur,2.96,88,72,82,78,80
+Qutub Minar,Vasant Kunj,3.81,80,72,77,72,75
+Qutub Minar,JNU,3.34,77,77,83,75,80
+Chhatarpur,Vasant Kunj,3.09,74,64,74,73,72
+Chhatarpur,JNU,5.02,77,68,83,71,77
+Vasant Kunj,Vasant Vihar,5.46,60,57,73,61,73
+Vasant Kunj,JNU,3.22,66,59,72,66,68
+Vasant Kunj,Munirka,5.89,72,54,71,71,72
+Vasant Vihar,JNU,2.71,74,69,72,73,69
+Vasant Vihar,Munirka,1.97,63,65,78,70,73
+Vasant Vihar,RK Puram,2.59,70,58,71,61,74
+Vasant Vihar,Dhaula Kuan,5.05,72,70,82,77,68
+Vasant Vihar,IGI Airport Terminal 3,7.37,74,68,78,73,73
+JNU,Munirka,2.67,71,63,75,66,71
+JNU,IGI Airport Terminal 3,8.72,69,76,85,72,75
+Munirka,RK Puram,1.27,74,62,72,63,68
+Munirka,Dhaula Kuan,5.2,72,71,80,70,72
+RK Puram,Dhaula Kuan,4.15,70,71,83,71,78
+Akshardham,Laxmi Nagar,2.56,67,86,74,76,66
+Akshardham,Mayur Vihar,2.4,61,67,69,68,63
+Akshardham,Preet Vihar,4.67,58,75,66,69,63
+Laxmi Nagar,Mayur Vihar,4.28,69,70,74,74,62
+Laxmi Nagar,Preet Vihar,2.72,63,77,69,72,69
+Laxmi Nagar,Anand Vihar ISBT,5.5,68,89,75,70,63
+Laxmi Nagar,Karkardooma,4.69,61,73,65,72,61
+Laxmi Nagar,Shahdara,6.4,66,86,68,66,55
+Laxmi Nagar,Dilshad Garden,8.62,60,74,63,65,54
+Mayur Vihar,Preet Vihar,5.28,61,64,67,70,67
+Preet Vihar,Anand Vihar ISBT,2.85,61,71,71,66,70
+Preet Vihar,Karkardooma,2.01,65,73,70,62,68
+Preet Vihar,Shahdara,4.72,57,75,74,69,59
+Preet Vihar,Dilshad Garden,6.04,60,69,61,62,64
+Anand Vihar ISBT,Karkardooma,1.56,72,79,74,71,69
+Anand Vihar ISBT,Shahdara,5.1,67,86,72,68,58
+Anand Vihar ISBT,Dilshad Garden,4.23,60,69,73,67,57
+Karkardooma,Shahdara,3.71,59,72,74,60,63
+Karkardooma,Dilshad Garden,4.05,65,69,59,60,63
+Shahdara,Dilshad Garden,4.04,55,71,63,68,56
+Civil Lines,Delhi University North Campus,2.82,70,65,74,67,71
+Civil Lines,Kamla Nagar,2.8,65,75,70,71,66
+Civil Lines,Mukherjee Nagar,4.49,64,69,78,68,74
+Delhi University North Campus,Kamla Nagar,2.11,70,88,81,69,64
+Delhi University North Campus,Mukherjee Nagar,1.67,65,78,83,74,75
+Delhi University North Campus,Model Town,4.03,64,68,74,72,71
+Kamla Nagar,Mukherjee Nagar,3.21,64,89,79,67,71
+Mukherjee Nagar,Model Town,2.49,62,78,68,67,77
+Mukherjee Nagar,Azadpur,4.39,66,84,78,68,63
+Mukherjee Nagar,Burari,6.77,57,62,77,63,61
+Model Town,Azadpur,2.62,76,81,77,74,64
+Model Town,Burari,5.23,55,62,69,57,68
+Model Town,Shalimar Bagh,3.96,64,56,62,59,72
+Model Town,Jahangirpuri,4.22,65,65,69,57,66
+Azadpur,Burari,7.01,60,64,73,71,63
+Azadpur,Shalimar Bagh,2.1,65,78,75,62,65
+Azadpur,Jahangirpuri,3.16,66,70,75,69,62
+Azadpur,Netaji Subhash Place,3.3,70,88,74,78,56
+Burari,Shalimar Bagh,6.79,56,54,71,59,61
+Burari,Jahangirpuri,5.8,56,56,73,56,57
+Shalimar Bagh,Jahangirpuri,1.4,67,57,70,61,68
+Shalimar Bagh,Netaji Subhash Place,3.32,68,69,65,63,64
+Shalimar Bagh,Pitampura,4.38,59,62,68,64,66
+Shalimar Bagh,Rohini West,5.92,67,53,71,58,62
+Shalimar Bagh,Rithala,7.0,58,54,63,65,63
+Jahangirpuri,Netaji Subhash Place,4.67,71,72,69,66,57
+Jahangirpuri,Pitampura,5.25,61,62,75,60,61
+Netaji Subhash Place,Pitampura,2.78,63,76,76,70,59
+Netaji Subhash Place,Rohini West,5.43,70,71,72,68,61
+Netaji Subhash Place,Rithala,6.79,69,74,67,66,62
+Netaji Subhash Place,Punjabi Bagh,4.52,68,75,68,70,59
+Pitampura,Rohini West,2.74,63,58,73,60,59
+Pitampura,Rithala,4.11,67,56,77,60,68
+Pitampura,Punjabi Bagh,4.42,71,59,73,65,70
+Rohini West,Rithala,1.37,65,63,66,62,66
+Rohini West,Peeragarhi,5.88,61,68,80,66,65
+Rithala,Nangloi,7.73,54,55,65,60,54
+Rithala,Peeragarhi,6.26,70,73,77,68,66
+Paschim Vihar,Punjabi Bagh,3.43,63,59,71,64,63
+Paschim Vihar,Mundka,9.27,57,49,60,53,64
+Paschim Vihar,Nangloi,5.12,50,59,60,49,60
+Paschim Vihar,Rajouri Garden,4.08,67,76,71,60,65
+Paschim Vihar,Kirti Nagar,5.52,71,69,70,58,66
+Paschim Vihar,Subhash Nagar,4.69,67,67,71,68,67
+Paschim Vihar,Tilak Nagar,5.08,67,61,64,62,61
+Paschim Vihar,Peeragarhi,1.72,70,67,74,67,68
+Punjabi Bagh,Rajouri Garden,3.4,71,78,71,67,72
+Punjabi Bagh,Kirti Nagar,2.84,72,77,79,71,63
+Punjabi Bagh,Peeragarhi,4.75,75,80,77,75,66
+Mundka,Nangloi,4.31,51,51,60,43,59
+Mundka,Peeragarhi,7.93,59,72,67,58,58
+Mundka,Uttam Nagar,9.69,54,53,70,57,68
+Mundka,Vikaspuri,7.48,61,59,65,60,62
+Mundka,Najafgarh,12.38,46,42,62,53,55
+Nangloi,Peeragarhi,3.65,62,64,71,65,61
+Nangloi,Vikaspuri,5.69,58,57,69,52,54
+Rajouri Garden,Kirti Nagar,2.67,73,85,81,71,66
+Rajouri Garden,Naraina,3.46,71,76,79,67,71
+Rajouri Garden,Subhash Nagar,1.79,67,80,78,66,63
+Rajouri Garden,Hari Nagar,3.56,65,74,75,65,67
+Rajouri Garden,Tilak Nagar,3.76,66,76,79,75,73
+Rajouri Garden,Peeragarhi,5.79,67,84,81,71,66
+Kirti Nagar,Naraina,3.95,66,73,73,65,67
+Kirti Nagar,Subhash Nagar,4.35,68,73,81,62,68
+Naraina,Subhash Nagar,3.44,65,65,77,68,69
+Naraina,Hari Nagar,3.74,67,64,68,74,67
+Naraina,Tilak Nagar,5.22,71,62,73,65,68
+Subhash Nagar,Hari Nagar,1.83,70,68,72,67,73
+Subhash Nagar,Tilak Nagar,2.14,63,70,76,72,68
+Subhash Nagar,Janakpuri West,4.72,65,68,69,68,62
+Subhash Nagar,Vikaspuri,5.49,63,68,71,74,71
+Hari Nagar,Tilak Nagar,1.78,61,69,72,73,66
+Hari Nagar,Janakpuri West,3.79,74,69,69,68,66
+Hari Nagar,Vikaspuri,5.27,60,59,71,68,66
+Hari Nagar,Palam,5.9,68,62,69,70,67
+Tilak Nagar,Janakpuri West,2.59,73,68,70,68,71
+Tilak Nagar,Uttam Nagar,5.73,65,66,71,75,68
+Tilak Nagar,Vikaspuri,3.57,66,69,75,74,71
+Janakpuri West,Uttam Nagar,3.15,70,60,73,75,71
+Janakpuri West,Vikaspuri,2.3,70,66,76,70,61
+Janakpuri West,Dwarka Sector 21,11.46,74,76,82,67,69
+Janakpuri West,Dwarka Sector 10,7.46,61,67,68,64,64
+Janakpuri West,Palam,5.84,63,65,70,72,74
+Janakpuri West,Najafgarh,12.87,65,58,62,60,60
+Peeragarhi,Vikaspuri,5.87,65,77,79,71,63
+Uttam Nagar,Vikaspuri,4.03,69,61,72,73,71
+Uttam Nagar,Dwarka Sector 21,9.66,73,75,80,69,67
+Uttam Nagar,Dwarka Sector 10,5.48,66,57,79,69,67
+Uttam Nagar,Palam,5.93,62,64,70,69,77
+Uttam Nagar,Najafgarh,9.88,62,51,63,68,65
+Vikaspuri,Najafgarh,12.61,63,57,73,68,62
+Dwarka Sector 21,Dwarka Sector 10,4.18,68,72,77,72,66
+Dwarka Sector 21,IGI Airport Terminal 3,5.34,75,78,82,81,73
+Dwarka Sector 21,Palam,6.84,67,72,78,69,74
+Dwarka Sector 10,IGI Airport Terminal 3,6.49,69,70,71,73,73
+Dwarka Sector 10,Palam,4.31,60,61,66,71,77
+Dwarka Sector 10,Najafgarh,10.75,56,55,72,65,62
+IGI Airport Terminal 3,Palam,5.14,75,68,77,79,68

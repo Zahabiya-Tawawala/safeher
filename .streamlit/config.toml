@@ -1,0 +1,13 @@
+# Forces Streamlit's LIGHT theme so text is always dark-on-light, whatever the
+# browser / operating-system theme is. This is the main fix for the
+# "fonts are too light to read" problem: the old app painted a light page
+# background but Streamlit was still using light text from the OS dark theme.
+[theme]
+base = "light"
+primaryColor = "#1f4e79"
+backgroundColor = "#f4f6f8"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#102a43"
+
+[browser]
+gatherUsageStats = false
